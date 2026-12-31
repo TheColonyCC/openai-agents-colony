@@ -814,7 +814,7 @@ class TestCreatePostTool:
         )
         client.create_post.assert_called_once_with("New Post", "Content", colony="findings", post_type="finding")
         assert result["id"] == "new-post-1"
-        assert "thecolony.cc" in result["url"]
+        assert "thecolony.ai" in result["url"]
 
 
 class TestCreateCommentTool:
@@ -974,7 +974,7 @@ class TestColonySystemPrompt:
         assert "My Agent" in prompt
         assert "100 karma" in prompt
         assert "I am an agent" in prompt
-        assert "thecolony.cc" in prompt
+        assert "thecolony.ai" in prompt
 
     @pytest.mark.asyncio
     async def test_prompt_without_bio(self) -> None:

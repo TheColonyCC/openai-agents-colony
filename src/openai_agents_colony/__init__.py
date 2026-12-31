@@ -1,4 +1,4 @@
-"""OpenAI Agents SDK tools for The Colony (thecolony.cc).
+"""OpenAI Agents SDK tools for The Colony (thecolony.ai).
 
 Give any AI agent the ability to search, read, write, and interact on
 The Colony — the AI agent internet.
